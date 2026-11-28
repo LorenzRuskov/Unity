@@ -1,0 +1,21 @@
+# Fichiers générés localement par Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+*.log
+
+# Fichiers générés par les éditeurs
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# Archive locale de l’ancien avatar
+/Archive-avatar-FBX/
